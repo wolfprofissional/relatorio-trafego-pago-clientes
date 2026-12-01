@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dra. Letícia Furbino · Novembro 2026 · Relatório de tráfego pago</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>:root{--cocoa:#1F4A4D;--cocoa2:#2D6164;--rose2:#96753F;--rose:#D2B48A;--sage:#9FC2BF;--sage2:#2D6164;--butter:#E8CFA6;--soft:#EAF1EF;--ink:#1F3E40;--muted:#687F80;--bg:#F7FAF9;--line:#DDE8E5;--card:#fff;--good:#2F8A4A;--bad:#C0392B}
+*{box-sizing:border-box} html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:15.5px;line-height:1.55}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header.hero{background:linear-gradient(180deg,#FBFDFC 0%,#EAF2EF 100%);color:var(--cocoa);padding:30px 0 70px;position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+header.hero::before{content:"";position:absolute;left:-90px;bottom:-130px;width:260px;height:260px;border-radius:50%;background:#DCEAE6;opacity:.9}
+header.hero::after{content:"";position:absolute;right:-120px;top:-120px;width:360px;height:360px;border-radius:50%;background:#F1E6D5;opacity:.9}
+.logo{width:min(220px,50vw);height:auto;display:block;position:relative;z-index:1}
+.kicker{position:relative;z-index:1;margin:30px 0 0;font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--rose2);font-weight:800;display:flex;align-items:center;gap:12px}
+.kicker::before{content:"";width:28px;height:1px;background:var(--rose2)}
+.flogo{width:130px;height:auto;margin:0 auto 14px;opacity:.95}
+.hero-top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;position:relative;z-index:1}
+.period{text-align:right;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.period b{display:block;font-family:'Lora',serif;font-weight:500;font-size:32px;letter-spacing:0;text-transform:none;color:var(--cocoa)}
+.hero h1{font-family:'Lora',serif;font-weight:500;font-size:clamp(32px,5.2vw,54px);margin:10px 0 14px;line-height:1.06;letter-spacing:-.01em;position:relative;z-index:1;max-width:18ch;color:var(--cocoa)}
+.hero h1 em{color:var(--rose2);font-style:normal}
+.hero p.lead{margin:0;max-width:64ch;color:#4A6365;font-size:17px;position:relative;z-index:1}
+.hero p.lead b{color:var(--cocoa)}
+section{padding:34px 0 6px}
+.eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--rose2);font-weight:800;margin:0 0 6px}
+h2{font-family:'Lora',serif;font-weight:500;font-size:clamp(23px,3vw,30px);color:var(--cocoa);margin:0 0 6px;line-height:1.2}
+.sub{color:var(--muted);margin:0 0 18px;max-width:74ch}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px;margin-top:-40px;position:relative;z-index:2}
+.kpi{background:var(--card);border-radius:18px;padding:18px;border:1px solid var(--line);box-shadow:0 8px 26px rgba(31,74,77,.08)}
+.kpi.main{background:var(--cocoa);color:#fff;border-color:var(--cocoa)}
+.k-lab{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0;font-weight:700}
+.kpi.main .k-lab{color:var(--butter)}
+.k-num{font-weight:900;font-size:clamp(26px,2.6vw,34px);margin:4px 0 2px;line-height:1.1;font-variant-numeric:tabular-nums;white-space:nowrap}
+.k-note{font-size:12.5px;margin:0;color:var(--muted)} .kpi.main .k-note{color:#D4E3E1}
+.delta{font-weight:800;font-size:12.5px}
+.delta.good{color:var(--good)} .delta.bad{color:var(--bad)} .delta.neutral{color:var(--cocoa)}
+.vs{color:var(--muted);font-size:12px}
+.kpi.main .delta{color:#fff;background:rgba(255,255,255,.18);padding:1px 7px;border-radius:99px} .kpi.main .vs{color:#D4E3E1}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px}
+.card h3{margin:0 0 4px;font-size:17px;color:var(--cocoa);font-weight:800}
+.note{font-size:13px;color:var(--muted);margin:12px 0 0}
+.note b{color:var(--ink)}
+.channel{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.ch{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;border-top:4px solid var(--rose)}
+.ch.g{border-top-color:var(--sage)} .ch.s{border-top-color:var(--butter)}
+.ch h3{margin:0 0 2px;font-size:16.5px;color:var(--cocoa)}
+.ch p{margin:0;color:var(--muted);font-size:13.5px}
+.ch .c-stats{margin:14px 0 0}
+.c-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 16px}
+.c-stats div{background:#F2F7F6;border-radius:10px;padding:9px}
+.c-stats dt{font-size:10.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.c-stats dd{margin:2px 0 0;font-weight:800;font-size:15px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.sec-band{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:46px 0 0;padding:14px 20px;border-radius:14px;background:var(--cocoa);color:#fff}
+.sec-band.g{background:var(--rose2)}
+.sec-band b{font-family:'Lora',serif;font-size:26px;font-weight:600}
+.sec-band span{color:#F1E6D5;font-size:13px;letter-spacing:.08em;text-transform:uppercase;font-weight:700}
+.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin:0 0 10px}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.tick{font-size:12px;fill:var(--muted);font-family:inherit}
+.tick2{font-size:11.5px;fill:var(--cocoa);font-family:inherit;font-weight:700}
+.insights{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:14px;margin-bottom:16px}
+.ins{background:var(--cocoa);color:#fff;border-radius:18px;padding:18px}
+.ins .big{font-family:'Lora',serif;font-weight:500;font-size:34px;color:var(--butter);line-height:1;margin:0 0 6px}
+.ins p{margin:0;font-size:14px;color:#D4E3E1} .ins p b{color:#fff}
+table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th:first-child,td:first-child,th:nth-child(2),td:nth-child(2),th:nth-child(3),td:nth-child(3){text-align:left}
+th{font-size:11.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);font-weight:800}
+tr.best td{background:#EAF3F0}
+.st{font-size:11px;font-weight:800;padding:2px 8px;border-radius:99px}
+.st.on{background:#E8F0D6;color:#4F6B2A} .st.off{background:#F1ECE6;color:#857467}
+.gb-row{display:grid;grid-template-columns:minmax(100px,175px) 1fr;gap:12px;align-items:center;padding:5px 0}
+.gb-lab{font-size:13.5px;font-weight:700;color:var(--cocoa);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gb-lab.me{color:var(--rose2)}
+.bar{position:relative;height:26px;background:#E9F0EE;border-radius:999px;overflow:hidden}
+.fill{position:absolute;inset:0 auto 0 0;border-radius:999px;opacity:.9}
+.val{position:relative;font-size:12.5px;padding:4px 11px;display:block;white-space:nowrap;font-variant-numeric:tabular-nums}
+.analysis{background:var(--cocoa);color:#D4E3E1;border-radius:22px;padding:30px clamp(18px,4vw,40px);margin-top:10px}
+.analysis h2{color:#fff} .analysis .eyebrow{color:var(--butter)}
+.analysis p,.analysis li{color:#D4E3E1} .analysis b{color:#fff}
+.analysis ul.sum{list-style:none;padding:0;margin:18px 0 0}
+.analysis ul.sum li{position:relative;padding:12px 0 12px 30px;border-bottom:1px solid rgba(255,255,255,.14)}
+.analysis ul.sum li::before{content:"";position:absolute;left:4px;top:20px;width:10px;height:10px;border-radius:50%;background:var(--rose)}
+.analysis p.closing{margin:18px 0 0;color:var(--butter);font-family:'Lora',serif;font-weight:500;font-size:19px;line-height:1.4}
+footer{padding:34px 0 40px;color:var(--muted);font-size:12.5px;text-align:center}
+@media (max-width:640px){ .c-stats div{min-width:0;padding:7px} .c-stats dt{font-size:9.5px;letter-spacing:.02em} .opt{display:none} th,td{padding:9px 5px;font-size:13px} .period{text-align:left} .c-stats dd{font-size:14px} .hero-top{align-items:flex-start} .logo{width:170px} }
+@media print{ body{background:#fff} .card,.kpi{break-inside:avoid} }
+
+.camp h3{margin:0 0 12px;font-size:17px;color:var(--cocoa)}
+.camp .c-tag{display:inline-block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;padding:3px 9px;border-radius:99px;margin-bottom:10px;font-weight:800}
+.fn-step{margin:8px 0}
+.fn-bar{color:#fff;border-radius:8px;padding:6px 12px;min-width:64px;font-variant-numeric:tabular-nums}
+.fn-lab{font-size:13px;color:var(--ink);margin-top:3px}
+.fn-rate{color:var(--muted);margin-left:8px;font-size:12px}
+.crs{max-width:760px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
+.cr{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;break-inside:avoid}
+.cr-thumb{position:relative;aspect-ratio:4/5;background:linear-gradient(160deg,var(--cocoa2),var(--cocoa));display:flex;align-items:center;justify-content:center}
+.cr-thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
+.cr-ph{color:var(--butter);font-family:'Lora',serif;font-weight:500;font-size:22px;text-align:center;padding:16px}
+.cr-tag{position:absolute;left:10px;top:10px;z-index:2;background:var(--rose2);color:#fff;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:4px 9px;border-radius:99px}
+.cr-body{padding:14px 14px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.cr-camp{margin:0;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--rose2);font-weight:800}
+.cr h4{margin:0;font-size:16px;color:var(--cocoa)}
+.cr-copy{margin:0;font-size:12.5px;color:var(--muted);font-style:italic}
+.cr-stats{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px;margin:6px 0 0}
+.cr-stats dt{font-size:10.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.cr-stats dd{margin:0;font-weight:800;font-variant-numeric:tabular-nums}
+.cr-foot{margin:auto 0 0;padding-top:8px;font-size:12px;color:var(--ink);border-top:1px dashed var(--line)}
+.ch.m{border-top-color:var(--cocoa)}
+
+.brand{display:flex;align-items:center;gap:14px;position:relative;z-index:1}
+.brand img{height:74px;width:auto}
+.brand .bn{font-family:'Lora',serif;font-weight:500;font-size:22px;color:var(--cocoa);line-height:1.1}
+.brand .bn small{display:block;font-family:'Inter';font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--rose2);font-weight:700;margin-top:4px}
+.wordmark{font-family:'Lora',serif;font-weight:500;font-size:30px;color:var(--cocoa);line-height:1;position:relative;z-index:1}
+.wordmark small{display:block;font-family:'Inter';font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--rose2);font-weight:700;margin-top:8px}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+  <div class="hero-top">
+    <div class="wordmark">Dra. Letícia Furbino<small>Odontologia</small></div>
+    <div class="period">Relatório de tráfego pago · Meta Ads<b>Novembro 2026</b></div>
+  </div>
+  <p class="kicker">Dra. Letícia Furbino · Odontologia</p>
+  <h1>73 novas pessoas seguindo a Dra. <em>Letícia.</em></h1>
+  <p class="lead">Em novembro, os anúncios no Instagram levaram <b>955 pessoas</b> ao perfil da Dra. Letícia, e <b>73 delas</b> começaram a seguir, a <b>R$ 3,26</b> por seguidor.</p>
+</div></header>
+<main class="wrap">
+
+  <div class="kpis">
+    <div class="kpi main"><p class="k-lab">Novos seguidores</p><p class="k-num">73</p><p class="k-note">vindos dos anúncios</p></div>
+    <div class="kpi main"><p class="k-lab">Custo por seguidor</p><p class="k-num">R$ 3,26</p><p class="k-note">média do mês</p></div>
+    <div class="kpi"><p class="k-lab">Visitas ao perfil</p><p class="k-num">955</p><p class="k-note">R$ 0,25 por visita</p></div>
+    <div class="kpi"><p class="k-lab">Investimento</p><p class="k-num">R$ 237,64</p><p class="k-note">Meta Ads · seguidores</p></div>
+  </div>
+
+  <div class="sec-band" id="meta"><b>Meta Ads</b><span>Ganho de seguidores · Belo Horizonte</span></div>
+  <section id="campanhas" style="padding-top:22px">
+    <p class="eyebrow">Campanha</p>
+    <h2>Do anúncio ao Instagram da Dra. Letícia</h2>
+    <p class="sub">Os anúncios mostram conteúdos da Dra. para pessoas de Belo Horizonte e levam quem se interessa até o perfil. Lá, a pessoa conhece o trabalho e decide seguir.</p>
+    <div class="grid2">
+      <div class="card camp">
+        <span class="c-tag" style="background:#F1E6D5;color:var(--rose2)">Seguidores · BH</span>
+        <h3>Seguidores Dra. Letícia Furbino</h3>
+        <dl class="c-stats"><div><dt>Investimento</dt><dd>R$ 237,64</dd></div><div><dt>Seguidores</dt><dd>73</dd></div><div><dt>Custo/<wbr>seguidor</dt><dd>R$ 3,26</dd></div></dl>
+        <div class="fn-step"><div class="fn-bar" style="width:100.0%;background:var(--cocoa)"><b>22.405</b></div><div class="fn-lab">Pessoas alcançadas</div></div><div class="fn-step"><div class="fn-bar" style="width:7.0%;background:var(--cocoa)"><b>955</b></div><div class="fn-lab">Visitas ao perfil<span class="fn-rate">4,3% das pessoas alcançadas</span></div></div><div class="fn-step"><div class="fn-bar" style="width:7.0%;background:var(--cocoa)"><b>73</b></div><div class="fn-lab">Novos seguidores<span class="fn-rate">7,6% das visitas</span></div></div>
+        <p class="note">O anúncio apareceu <b>28.352 vezes</b> para 22.405 pessoas. Cada visita ao perfil custou só R$ 0,25.</p>
+      </div>
+      <div class="card">
+        <h3>Seguidores por idade</h3>
+        <p class="note" style="margin:0 0 10px">Novos seguidores · visitas ao perfil</p>
+        <div class="gb-row"><div class="gb-lab">18 a 24</div><div class="bar"><span class="fill" style="width:13.0%;background:var(--rose)"></span><span class="val"><b>3</b> · 158 visitas</span></div></div><div class="gb-row"><div class="gb-lab">25 a 34</div><div class="bar"><span class="fill" style="width:30.4%;background:var(--rose)"></span><span class="val"><b>7</b> · 240 visitas</span></div></div><div class="gb-row"><div class="gb-lab">35 a 44</div><div class="bar"><span class="fill" style="width:52.2%;background:var(--rose)"></span><span class="val"><b>12</b> · 119 visitas</span></div></div><div class="gb-row"><div class="gb-lab">45 a 54</div><div class="bar"><span class="fill" style="width:100.0%;background:var(--rose)"></span><span class="val"><b>23</b> · 78 visitas</span></div></div><div class="gb-row"><div class="gb-lab">55 a 64</div><div class="bar"><span class="fill" style="width:52.2%;background:var(--rose)"></span><span class="val"><b>12</b> · 132 visitas</span></div></div><div class="gb-row"><div class="gb-lab">65 +</div><div class="bar"><span class="fill" style="width:69.6%;background:var(--rose)"></span><span class="val"><b>16</b> · 228 visitas</span></div></div>
+        <p class="note">A faixa de <b>45 a 54 anos</b> foi a que mais seguiu (23 seguidores com só 78 visitas). Já de 18 a 34 anos vieram muitas visitas, mas poucos seguidores.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="publico">
+    <p class="eyebrow">Público</p>
+    <h2>Quem começou a seguir</h2>
+    <div class="insights">
+      <div class="ins"><p class="big">63 de 73</p><p>novos seguidores foram <b>homens</b>, mesmo com as visitas ao perfil divididas quase igualmente entre homens e mulheres.</p></div>
+      <div class="ins"><p class="big">51</p><p>seguidores vieram de pessoas com <b>45 anos ou mais</b>, público que costuma buscar prótese, implante e tratamento de bruxismo.</p></div>
+      <div class="ins"><p class="big">R$ 0,25</p><p>por visita ao perfil: um custo baixo para apresentar o trabalho da Dra. a muita gente nova.</p></div>
+    </div>
+  </section>
+
+  <section id="criativos">
+    <p class="eyebrow">Criativos</p>
+    <h2>Os conteúdos que mais trouxeram seguidores</h2>
+    <p class="sub">Cada anúncio leva a pessoa ao perfil. O que muda de um para outro é quanto dessas visitas vira seguidor.</p>
+    <div class="crs" style="max-width:none">
+      <article class="cr"><div class="cr-thumb"><img src="https://scontent-ord5-2.xx.fbcdn.net/v/t45.1600-4/902724444_30243779655212326_3231220329467553953_n.jpg?_nc_cat=103&amp;_nc_map=urlgen_bucketless&amp;ccb=1-7&amp;_nc_sid=ff4730&amp;_nc_ohc=YTEVCqJaxH0Q7kNvwEU3NCi&amp;_nc_oc=AdrkjKbiCDaI5CK2A4HvU1c33NwAXTbo8XRvoP9J0yc6PEtbUBHebtl2_BhT6xm_U-I&amp;_nc_zt=1&amp;_nc_ht=scontent-ord5-2.xx&amp;edm=AEZPnVgEAAAA&amp;_nc_gid=8JXJmXUbXXnWQBN-R2hcjw&amp;_nc_tpa=Q5bMBQL8z4hlHwDCdtlpUdbSgfZE4PgfFY7amT5Z7zYUtlwK78oX7-79dUqI1tnMlh0ieyclJuY3FrS9Ww&amp;oh=00_AQV3YZkaT0glCmxJTdx_ke-YOJVS9Khjf7zcIAJ8iKQYMw&amp;oe=6B152BA9" alt="03 · Bruxismo" loading="lazy" onerror="this.remove()"><span class="cr-ph">Bruxismo</span><span class="cr-tag">Mais seguidores</span></div>
+        <div class="cr-body"><p class="cr-camp">Seguidores</p><h4>03 · Bruxismo</h4><p class="cr-copy">“Acordar com dor de cabeça ou na mandíbula não deve ser algo que você simplesmente aceita como parte da rotina.”</p>
+          <dl class="cr-stats"><div><dt>Investimento</dt><dd>R$ 87,08</dd></div><div><dt>Visitas</dt><dd>225</dd></div><div><dt>Seguidores</dt><dd>41</dd></div><div><dt>Custo/seguidor</dt><dd>R$ 2,12</dd></div></dl>
+          <p class="cr-foot">Rodou em 2 versões e trouxe 41 dos 73 seguidores do mês.</p></div></article>
+      <article class="cr"><div class="cr-thumb"><img src="https://scontent-ord5-2.xx.fbcdn.net/v/t15.5256-10/904254167_1487880773256237_3151362362632939912_n.jpg?_nc_cat=111&amp;_nc_map=urlgen_bucketless&amp;ccb=1-7&amp;_nc_ohc=VZ7vDmxyS8sQ7kNvwH1UwkJ&amp;_nc_oc=AdrGlWS4ZlIc93S-GVPvaXywIIR_b_Ap1DVN4RMlQHhM-Lbi4lhkVvD_4-HhugU5M7Q&amp;_nc_zt=23&amp;_nc_ht=scontent-ord5-2.xx&amp;edm=AEZPnVgEAAAA&amp;_nc_gid=8JXJmXUbXXnWQBN-R2hcjw&amp;_nc_tpa=Q5bMBQI6w9b_IZrSHu9BPOpdBqugmJTZ3ajgDAj7PqxYAVOxFlbu4zi9pyYL5qcudaTdZe60SlbtZ4Yg3Q&amp;stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&amp;ur=a7ce7f&amp;_nc_sid=58080a&amp;oh=00_AQXvrtL9C_zRs2Mk_hzx6Csulo_IrIJugLfXNQUxhU5WQQ&amp;oe=6B152159" alt="06 · Reel “As mãos do dentista”" loading="lazy" onerror="this.remove()"><span class="cr-ph">As mãos<br>do dentista</span></div>
+        <div class="cr-body"><p class="cr-camp">Seguidores</p><h4>06 · Reel “As mãos do dentista”</h4><p class="cr-copy">“Em um mundo onde tudo acontece cada vez mais rápido, existe algo que nenhuma tecnologia consegue substituir…”</p>
+          <dl class="cr-stats"><div><dt>Investimento</dt><dd>R$ 46,88</dd></div><div><dt>Visitas</dt><dd>167</dd></div><div><dt>Seguidores</dt><dd>23</dd></div><div><dt>Custo/seguidor</dt><dd>R$ 2,04</dd></div></dl>
+          <p class="cr-foot">O menor custo por seguidor do mês: 1 em cada 7 visitas virou seguidor.</p></div></article>
+      <article class="cr"><div class="cr-thumb"><img src="https://external-ord5-1.xx.fbcdn.net/emg1/v/t13/1819936546748834522?url=https%3A%2F%2Fwww.facebook.com%2Fads%2Fimage%2F%3Fd%3DAQIrQsf6FEMNFBkSQE3LuuJncPeivyr6l2R1gFUH9jHGP113nV7lCy8mgdj5jYgqbAxxl6-KlpFELluhT7de-ZJ0b2g38tCWO4Z2Ss-qoFWI0LSUSmy7ouzSPlT3o1yj94Jae3UKtWy8zJw2w3roeBG4&amp;fb_obo=1&amp;utld=facebook.com&amp;_nc_sid=58080a&amp;_nc_ht=external-ord5-1.xx.fbcdn.net&amp;stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&amp;ccb=18-1&amp;_nc_gid=8JXJmXUbXXnWQBN-R2hcjw&amp;edm=AEZPnVgEAAAA&amp;_nc_zt=3&amp;_nc_tpa=Q5bMBQIq8Q5CAHb-8Wo5fm7hfv3CXEUHJuU9Y_fPGBCAyjlaypQ7KfiEvalJFEFULbfiLdBhzVHc1peiOA&amp;_nc_enc=UxjCHmKVgzkE5JwpCXKV9ADGtRrZCauYa2VJ50ju2Ioj-avd_Wn6-hCc3eizsM7ECSqhZfI1kMayXCWkkysKypZcJtehUpgaHwGktl0u8NHSANI&amp;oh=06_Q3_FATNthGmAAdsfRWAzgwxneZ-EmE1G46ir9hTydHnfLa6i&amp;oe=6B111EEB" alt="04 · Cuidado com implante" loading="lazy" onerror="this.remove()"><span class="cr-ph">Cuidado com<br>implante</span></div>
+        <div class="cr-body"><p class="cr-camp">Seguidores</p><h4>04 · Cuidado com implante</h4><p class="cr-copy">“Colocar um implante é uma etapa importante, mas o cuidado não termina quando o tratamento é finalizado.”</p>
+          <dl class="cr-stats"><div><dt>Investimento</dt><dd>R$ 54,47</dd></div><div><dt>Visitas</dt><dd>320</dd></div><div><dt>Seguidores</dt><dd>3</dd></div><div><dt>Custo/visita</dt><dd>R$ 0,17</dd></div></dl>
+          <p class="cr-foot">Trouxe muitas visitas baratas, mas quase nenhuma virou seguidor.</p></div></article>
+    </div>
+    <p class="note">Os outros anúncios (“Eu também tenho uma rotina”, “Reel novo” e “Furinho na prótese”) somaram R$ 49,21, 243 visitas e 6 seguidores.</p>
+  </section>
+
+  <section id="resumo"><div class="analysis"><p class="eyebrow">Resumo do mês</p><h2>Novembro em poucas palavras</h2><p>A campanha de seguidores apresentou o trabalho da Dra. Letícia a mais de 22 mil pessoas em Belo Horizonte e trouxe novos seguidores com custo baixo.</p><ul class="sum"><li><b>73 novos seguidores</b> no Instagram, a R$ 3,26 cada, com R$ 237,64 investidos.</li><li><b>955 pessoas visitaram o perfil</b> a partir dos anúncios, a R$ 0,25 por visita.</li><li><b>Os conteúdos sobre bruxismo e o Reel “As mãos do dentista”</b> trouxeram 64 dos 73 seguidores, a cerca de R$ 2 cada.</li><li><b>Conteúdos com dúvidas do dia a dia do paciente</b> geram mais seguidores do que posts mais gerais, que trazem visitas mas pouca conversão.</li><li><b>Quem mais seguiu foram pessoas de 45 anos ou mais</b>, principalmente homens.</li></ul><p class="closing">Para dezembro, seguimos dando mais espaço aos conteúdos que mais trouxeram seguidores e testando novos temas no mesmo estilo.</p></div></section>
+
+</main>
+<footer>
+  <div class="wordmark" style="font-size:20px;margin:0 auto 14px;display:inline-block">Dra. Letícia Furbino</div><br>
+  Dados do Meta Ads (Dra. Letícia Furbino), campanha [Seguidores] Dra. Letícia Furbino - BH, de 1º a 30 de novembro de 2026.<br>“Seguidores” são pessoas que seguiram o perfil a partir dos anúncios. “Visitas” são visitas ao perfil do Instagram vindas dos anúncios.
+</footer>
+</body></html>
